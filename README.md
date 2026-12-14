@@ -30,7 +30,7 @@ Against the judge's brief, in its order:
 python3 main.py
 ```
 
-Writes the entry to `/output/entry.txt` (override with `OUTPUT_DIR` for a local run, e.g. `OUTPUT_DIR=output python3 main.py`). Deterministic: no randomness, no network, no clock. The program scores 6 candidate lines against the 5 judge criteria (funny weighted first, then honesty, then relatability) and writes the best-scoring one, with a gate check mirroring the competition gate (UTF-8, 1–280 characters, not whitespace-only, exactly one line).
+Writes the entry to `/output/entry.txt` (override with `OUTPUT_DIR` for a local run, e.g. `OUTPUT_DIR=output python3 main.py`). Deterministic: no randomness, no network, no clock. The program scores 7 candidate lines against the 5 judge criteria (funny weighted first, then honesty, then relatability) and writes the best-scoring one, with a gate check mirroring the competition gate (UTF-8, 1–280 characters, not whitespace-only, exactly one line).
 
 ---
 

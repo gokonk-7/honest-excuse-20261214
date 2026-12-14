@@ -28,6 +28,8 @@ CANDIDATES = [
      "very educational.", 4, 4, 4, 3, 5),
     ("I prioritised it so hard I cleared everything else first so nothing "
      "could interrupt it, and everything else took the whole week.", 4, 3, 4, 5, 3),
+    ("Sorry \u2014 every day it looked like a two-hour job, so I kept saving "
+     "it for a two-hour gap that my calendar has never once contained.", 5, 4, 5, 5, 4),
 ]
 
 WEIGHTS = (3, 5, 4, 3, 2)  # brief order: funny > honest > relatable
